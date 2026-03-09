@@ -1,6 +1,6 @@
 {
   "name": "apple-receipt-verify",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A modern JavaScript module for Apple In-App Purchase receipt validation.",
   "main": "./dist/cjs/index.cjs",
   "type": "module",

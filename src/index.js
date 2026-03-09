@@ -188,8 +188,8 @@ const configSchema = z.object({
 
 const validateSchema = z.object({
   verbose: z.boolean({ message: '"verbose" must be a boolean' }).optional(),
-  receipt: z.string({ message: '"receipt" must be a string' }).regex(/^[A-Za-z0-9+/]*={0,2}$/, '"receipt" must be a valid base64 string'),
-  device: z.string({ message: '"device" must be a string' }).regex(/^[A-Za-z0-9]{8}-[A-Za-z0-9]{4}-[A-Za-z0-9]{4}-[A-Za-z0-9]{4}-[A-Za-z0-9]{12}$/).optional(),
+  receipt: z.string({ message: '"receipt" must be a string' }).min(1, { message: '"receipt" must not be empty' }),
+  device: z.string({ message: '"device" must be a string' }).optional(),
   secret: z.string({ message: '"secret" must be a string' }).optional(),
   environment: environmentSchema,
   extended: z.boolean({ message: '"extended" must be a boolean' }).optional(),

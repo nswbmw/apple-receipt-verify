@@ -134,7 +134,7 @@ describe('Queries', () => {
   })
 
   it('Should fail if invalid receipt', async () => {
-    await expect(verify.validate({ receipt: '---+' })).rejects.toThrow('"receipt" must be a valid base64 string')
+    await expect(verify.validate({ receipt: '' })).rejects.toThrow('"receipt" must not be empty')
   })
 
   it('Should fail if invalid excludeOldTransactions', async () => {
